@@ -1,0 +1,4 @@
+.env
+handoffs/
+__pycache__/
+*.pyc
